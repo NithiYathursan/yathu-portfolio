@@ -160,7 +160,51 @@ const projects: Project[] = [
     "hoverImage": "",
     "github": "https://github.com/NithiYathursan/Loan-eligibility-prediction-system",
     "liveUrl": ""
-  }
+  },
+  {
+  "id": 6,
+  "slug": "aws-customer-churn",
+  "title": "AWS Customer Churn Prediction",
+  "type": "Cloud-Based Data Analytics",
+  "role": "Group Academic Project",
+  "tech": [
+    "Python",
+    "SQL",
+    "AWS S3",
+    "AWS Lambda",
+    "Amazon Athena",
+    "CloudWatch",
+    "Scikit-learn"
+  ],
+  "description": "Predict customer churn using machine learning and AWS cloud-based data analytics.",
+  "overview": "A cloud-based analytics solution designed to identify customers at risk of churn and uncover key factors influencing customer retention.",
+  "architecture": "Customer data → AWS S3 → Lambda validation → Amazon Athena → Data preprocessing → Machine learning → Model evaluation.",
+  "implementation": "Developed a cloud-based data analytics workflow and compared Logistic Regression and Random Forest models to identify customer churn patterns and support data-driven retention strategies.",
+  "stats": [
+    {
+      "value": "78.57%",
+      "label": "Random Forest Accuracy"
+    },
+    {
+      "value": "0.8415",
+      "label": "Logistic Regression ROC-AUC"
+    },
+    {
+      "value": "26.54%",
+      "label": "Customer Churn Rate"
+    }
+  ],
+  "myRole": [
+    "Data preprocessing and exploratory data analysis",
+    "AWS cloud-based data processing",
+    "Machine learning model development and evaluation",
+    "Customer churn analysis"
+  ],
+  "images": [],
+  "hoverImage": "",
+  "github": "https://github.com/Ashrif-aham/Customer_Churn_Prediction",
+  "liveUrl": ""
+}
 ];
 export function getAllProjects(): Project[] {
   return projects;
